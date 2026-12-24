@@ -20,7 +20,7 @@ Averages of 400 runs.
 | The same, payout capped at half the volume brought | 0% | 8.1% | 7.1% | 91.9% |
 
 **Changing the metric does not help.** The network fee is 0.5%, so moving fake money is nearly free, and each metric only changes
-what a faker buys. At today's numbers, the first full quarter's stream is about $220,000 against about $3,500 of real volume. One
+what a faker buys. At the 10% service weight the FIP starts from, a quarter's stream is about $220,000 against about $3,500 of real volume. One
 party paying itself $100,000 spends $500 in fees and takes 97% of the stream, about $212,000.
 
 **A bond with an audit does help**, and the size it needs is a formula: `(1 - q) / (q + r)` times the payout, where `q` is the chance a
@@ -41,7 +41,7 @@ So the useful question is how often self-dealing can be caught.
 - "0%" for the bond rows means faking loses money for a faker who only wants the payout. Someone with another motive is not modelled.
 - Paying real, independent clients to spend is not modelled, and would be harder to catch.
 - Real volume is invented: it starts at the $3,500 FIP-0118 gives as current and grows 50% a quarter. If it triples every quarter
-  for three years, fakers still take 66% under the volume rule.
+  for three years, fakers still take about two thirds under the volume rule.
 - FIL at $0.44 (2026-12-23), 20M FIL issued a year (the FIP's indicative figure), $0.50 to run one fake client. `results.json` has
   the same table at FIL $0.20 and $2, gas $0.05 and $10, a 5% fee, half the issuance, and 1 to 20 fakers. The order never changes.
 
